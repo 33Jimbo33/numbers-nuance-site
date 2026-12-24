@@ -7,7 +7,4 @@
 User-agent: *
 Allow: /
 
-# Internal review tool, not for indexing.
-Disallow: /copy-proof.html
-
 Sitemap: https://numbers-nuance.com/sitemap.xml

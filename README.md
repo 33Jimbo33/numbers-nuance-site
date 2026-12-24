@@ -128,6 +128,46 @@ Telling it what tripped the trap only helps it try again.
 Neither check can fire for a real person: the honeypot is unreachable, and
 three seconds is far below human speed on this form.
 
+## SEO, AEO and GEO
+
+Technical groundwork is done (23 Dec 2026). Domain: **numbers-nuance.com**.
+
+| In place | Where |
+|---|---|
+| Search-ready titles + descriptions, per page | each `*.html` `<head>` |
+| Canonical URLs, `og:url`, `og:image` | each `*.html` `<head>` |
+| `AccountingService` structured data | each page's JSON-LD block |
+| `sitemap.xml`, `robots.txt`, `.nojekyll` | project root |
+| 1200×630 share card | `assets/share-card.png` |
+
+Two deliberate choices worth knowing:
+
+- **No `review` or `aggregateRating` markup.** One published testimonial is
+  invented. Review schema on a fabricated review is precisely what Google's
+  spam policy targets. Add ratings only once every testimonial is a real
+  client.
+- **Titles are static, in the HTML.** `site.js` used to prepend the brand at
+  runtime, which produced `Numbers & Nuance — … | Numbers & Nuance` — the name
+  twice, 80+ characters, keywords pushed past where Google truncates. That
+  override was removed. **Edit titles in the HTML, not in JS.**
+
+Regenerate the share card from `assets/share-card.png` only if the brand
+changes; the source HTML for it is not kept in the repo.
+
+### Still to do
+
+- **Google Business Profile** — the single biggest lever for local search, and
+  entirely off-site. Register as a *Service Area Business* so her home address
+  stays private. Ask Jaye and Lorie for reviews there.
+- **FAQ content + `FAQPage` schema** — the biggest on-site content gap, and the
+  main lever for answer engines. Needs Karly's real answers.
+- **Per-service and per-industry pages.** Nine services and five industries
+  currently share one page; dedicated pages are what rank.
+- **Her email is on `krconsulting.co`**, not `numbers-nuance.com`. That
+  inconsistency splits the business's identity for search engines and AI
+  alike. Once GoDaddy email is set up on the new domain, move to
+  `karly@numbers-nuance.com` and get a fresh Web3Forms key for it.
+
 ## The design
 
 Warm white ground (`#FDFCFA`) with soft charcoal ink — never stark black.
