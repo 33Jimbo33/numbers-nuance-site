@@ -76,6 +76,27 @@ http://localhost:4321
 are gone. To re-theme, change the two keys in `ACTIVE` near the top of
 `shared/content.js`; the other names and palettes are still defined there.
 
+## Hosting and deploys
+
+Live at **https://numbers-nuance.com** (went live 24 Dec 2026).
+
+- **Host:** GitHub Pages, free tier, from `33Jimbo33/numbers-nuance-site`
+  (public — free Pages requires it, which is why `.gitignore` holds back the
+  client details and the assumptions log).
+- **Deploy:** push to `main`. Pages rebuilds in about a minute. There is no
+  build step, no CI, nothing to run.
+- **DNS:** stays at **GoDaddy** — four A records on the apex pointing at
+  `185.199.108–111.153`, and `www` as a CNAME to `33jimbo33.github.io`.
+  Deliberate: GoDaddy writes her business email's MX/SPF/DKIM records
+  automatically, and moving nameservers elsewhere would break that.
+- **HTTPS:** Let's Encrypt via GitHub, covering the apex and `www`,
+  auto-renewing. `www` and the old `github.io` URL both 301 to the apex.
+- **`CNAME`** in the repo root is what binds the domain. Do not delete it;
+  removing it drops the custom domain.
+
+To roll back a bad change: `git revert <sha> && git push`. Pages redeploys the
+previous state within a minute.
+
 ## How the contact form sends mail
 
 **This is set up and working.** A static site cannot send email on its own, so
