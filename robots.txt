@@ -1,0 +1,13 @@
+# Numbers & Nuance — numbers-nuance.com
+#
+# NOTE: while every page still carries <meta name="robots" content="noindex">,
+# that meta tag wins and the site stays out of search results regardless of
+# what this file says. Remove the noindex tags to actually go live.
+
+User-agent: *
+Allow: /
+
+# Internal review tool, not for indexing.
+Disallow: /copy-proof.html
+
+Sitemap: https://numbers-nuance.com/sitemap.xml

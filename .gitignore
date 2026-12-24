@@ -1,0 +1,22 @@
+# GitHub Pages on the free plan requires a PUBLIC repo, so anything in here
+# is readable by anyone. Everything listed below stays local for that reason.
+
+# Real client contact details and the record of what on the site is invented.
+# Must never be published. Keep your local copy — it is not backed up by git.
+ASSUMPTIONS.md
+docs/
+
+# Internal copy-review tool. It flags unfinished copy and would otherwise be
+# served publicly at /copy-proof.html.
+copy-proof.html
+
+# Build/review scratch
+.review-shots/
+.claude/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Audit harnesses (scratch, regenerated as needed)
+_*.html
