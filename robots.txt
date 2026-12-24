@@ -1,8 +1,7 @@
 # Numbers & Nuance — numbers-nuance.com
 #
-# NOTE: while every page still carries <meta name="robots" content="noindex">,
-# that meta tag wins and the site stays out of search results regardless of
-# what this file says. Remove the noindex tags to actually go live.
+# The five content pages are indexable. 404 and the internal copy-review
+# tool keep their noindex: a 404 in the search index is a defect.
 
 User-agent: *
 Allow: /

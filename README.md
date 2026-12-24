@@ -212,10 +212,12 @@ These are blockers, roughly in the order they bite:
   About page.
 - **Lorie Theobald's company name** — "Crystal CommuniTea Shop" was inferred
   from her email address, not confirmed.
-- **Remove `<meta name="robots" content="noindex, nofollow">`** from all six
-  pages — but *only after* the invented testimonial is gone. Until then the
-  `noindex` is the one thing keeping an unmarked fake quote out of search
-  results, so leave it in place.
+- **The invented testimonial is still published** (Garrett Lind, Northbound
+  Goods). `noindex` was removed from the five content pages on 23 Dec 2026 at
+  James's direction, so this is no longer gated by anything — the moment the
+  site is deployed, a fabricated testimonial for a real business becomes
+  publicly discoverable. Replace it with a real client, or run two
+  testimonials.
 - **Fill in `og:url` and `og:image`** in each page's head once the domain is
   known, or link previews stay plain text.
 - **Have a lawyer read the privacy policy.** It is written to match what the
